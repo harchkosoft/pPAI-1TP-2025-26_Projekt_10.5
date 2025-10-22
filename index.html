@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form action="#">
+      <div class="form-group">
+        <label for="text"> tekstuj </label><br />
+        <input type="text" id="text" name="text" placeholder="tekst" required />
+        <br />
+      </div>
+      <div class="form-group">
+        <label for="email">Adres email</label><br />
+        <input
+          type="email"
+          name="email"
+          id="email"
+          required
+          placeholder="wpisz email"
+        />
+      </div>
+      <br /><br />
+
+      <div class="form-group">
+        <p>Płeć:</p>
+        <input type="radio" id="m" name="plec" checked required />
+        <label for="m">M</label><br />
+      </div>
+      <input type="radio" id="k" name="plec" value="K" />
+      <label for="k">K</label>
+
+      <br /><br />
+      <div class="form-group">
+        <input type="checkbox" id="czerwony" name="czerwony" checked required />
+        <label for="czerwony" style="color: #ff0000">Czerwony</label><br />
+        <input type="checkbox" id="zielony" name="zielony" checked required />
+        <label for="zielony" style="color: #008000">Zielony</label>
+      </div>
+      <br /><br />
+      <div class="form-group"></div>
+      <label for="miejsce">Wybierz miejsce:</label><br />
+      <select id="miejsce" name="miejsce">
+        <option value="">Wybierz</option>
+        <option value="lazienki">Łazienki Królewskie</option>
+        <option value="palac">Pałac Kultury</option>
+        <option value="stadion">Stadion Narodowy</option>
+        <option value="muzeum">Muzeum W.P.</option></select
+      ><br /><br />
+
+      <input type="submit" value="Wyślij" />
+      <input type="reset" value="Reset" />
+    </form>
+  </body>
+</html>
